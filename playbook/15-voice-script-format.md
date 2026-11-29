@@ -83,6 +83,7 @@ What the tool hands to ElevenLabs (`gratitude.v4.txt`, 159 words, 918 characters
 ## 6. When a take is not right
 
 - Too flat: lower Stability to 40 and generate again, or add one direction where the feeling turns. Not both.
+- Lively (Jacob, 2026-11-29: "make sure the voice is lively"): Stability 35 plus (excited) on the first line, (curious) on the first question and (excited) on the turn, two words starred. Through the connector that is `voice_settings.stability` 0.35 on the flow node, then run the node. His verdict on the first one is open.
 - Too much, over-acted: raise Stability to 60, take out a direction.
 - A word said wrong: a line in `data/voice/pronounce.tsv`, run the tool again.
 - Pace wrong: v4 has no speed slider. The house fix is `vofit.py` at 1.20x (section 3b). Shorter sentences and a (beat) slow a line down; fewer commas speed it up. A clone rebuilt from a sample at your real pace fixes it at the root, instant or professional.
