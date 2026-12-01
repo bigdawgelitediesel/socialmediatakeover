@@ -31,7 +31,7 @@ It writes `my-script.v4.txt` next to the script, prints the character count (one
 3. Model: **Eleven v4**.
 4. Settings: Stability 50, Similarity 75, Clone Strength 0 (the slider only appears with the professional clone). Leave them there; change the words, not the sliders.
 5. Paste the whole `.v4.txt`. Generate. Two free regenerations within two hours if nothing changes. Listen to all three, keep one.
-6. Download the MP3. Put it in Drive `VIDEO\raw` with the same name as the script, and the posting kit says the voice is the clone.
+6. Download the MP3. Put it in Drive `VIDEO\finished\<PROJECT>\voice files` (one folder per project, Jacob 2026-11-29; make the project folder if it is new), named after the script, and the posting kit says the voice is the clone.
 
 Or send me the plain script. I run the tool, generate two takes through the connector in this session, and you pick. It spends your credits either way; a one-minute reel is about 900.
 
